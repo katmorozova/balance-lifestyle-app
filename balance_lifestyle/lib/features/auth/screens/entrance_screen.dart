@@ -12,22 +12,27 @@ class EntranceScreen extends StatelessWidget {
       backgroundColor: AppColors.background,
       body: SafeArea(
         child: Padding(
-          padding: const EdgeInsets.symmetric(horizontal: 16.0,vertical: 8.0),
-            child: Column(
-              mainAxisAlignment: MainAxisAlignment.center,
-              children: [
-                const Spacer(),
-                //Widget auth logo
-                AuthLogoHeader(),
-                const SizedBox(height: 30.0),
-                //Widget entrance screen
-                Expanded(
-                  flex: 2,
-                  child: EntrancePage(onLoginPressed: () {  }, onSignUpPressed: () {  },),
-                ),
-              const Spacer(),
-              ],
-            ),
+          padding: const EdgeInsets.symmetric(horizontal: 24.0, vertical: 16.0),
+          child: Column(
+            mainAxisAlignment: MainAxisAlignment.spaceAround,
+            crossAxisAlignment: CrossAxisAlignment.center,
+            children: [
+              const Spacer(flex: 4),
+              //Widget auth logo
+              AuthLogoHeader(),
+              const Spacer(flex: 2),
+              //Widget entrance screen
+              EntrancePage(
+                onLoginPressed: () {
+                  //Lógica de acción para LOGIN(mostrar pantalla de login/entrada)
+                },
+                onSignUpPressed: () {
+                  //Lógica de acción para SIGN UP/registrar usuario-> MOSTRAR pantalla Sign Up
+                },
+              ),
+              const Spacer(flex: 1),
+            ],
+          ),
         ),
       ),
     );
