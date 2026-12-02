@@ -1,5 +1,6 @@
 import 'package:balance_lifestyle/features/auth/screens/entrance_screen.dart';
 import 'package:balance_lifestyle/features/home/screens/home_page.dart';
+import 'package:balance_lifestyle/theme/app_colors.dart';
 import 'package:flutter/material.dart';
 
 void main() {
@@ -15,7 +16,7 @@ class MyApp extends StatelessWidget {
       title: 'Balance Lifestyle',
       theme: ThemeData(
         colorScheme: .fromSeed(
-          seedColor: const Color.fromARGB(255, 185, 158, 233),
+          seedColor: AppColors.background,
         ),
       ),
       home: const EntranceScreen(),
