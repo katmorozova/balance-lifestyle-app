@@ -1,7 +1,6 @@
 import 'package:balance_lifestyle/features/auth/screens/login_screen.dart';
 import 'package:balance_lifestyle/features/auth/widgets/auth_logo_header.dart';
 import 'package:balance_lifestyle/features/auth/widgets/entrance_page.dart';
-import 'package:balance_lifestyle/features/auth/widgets/login_page.dart';
 import 'package:balance_lifestyle/theme/app_colors.dart';
 import 'package:flutter/material.dart';
 
@@ -31,7 +30,7 @@ class EntranceScreen extends StatelessWidget {
                     context,
                     MaterialPageRoute(
                       builder: (context) => LoginScreen(
-                       
+                        
                       ),
                     ),
                   );
