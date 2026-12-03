@@ -1,4 +1,5 @@
 import 'package:balance_lifestyle/features/auth/screens/login_screen.dart';
+import 'package:balance_lifestyle/features/auth/screens/signup_screen.dart';
 import 'package:balance_lifestyle/features/auth/widgets/auth_logo_header.dart';
 import 'package:balance_lifestyle/features/auth/widgets/entrance_page.dart';
 import 'package:balance_lifestyle/theme/app_colors.dart';
@@ -37,6 +38,14 @@ class EntranceScreen extends StatelessWidget {
                 },
                 onSignUpPressed: () {
                   //Lógica de acción para SIGN UP/registrar usuario-> MOSTRAR pantalla Sign Up
+                  Navigator.push(
+                    context,
+                    MaterialPageRoute(
+                      builder: (context) => SignupScreen(
+                        
+                      ),
+                    ),
+                  );
                 },
               ),
               const Spacer(flex: 1),
