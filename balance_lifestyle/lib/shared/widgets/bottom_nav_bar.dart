@@ -1,9 +1,10 @@
+import 'package:balance_lifestyle/shared/screens/under_development_screen.dart';
 import 'package:balance_lifestyle/theme/app_colors.dart';
 import 'package:flutter/material.dart';
 
 class MenuNavegador extends StatelessWidget {
   @override
-  Widget build(Object context) {
+  Widget build(BuildContext context) {
     return BottomNavigationBar(
       backgroundColor: AppColors.background,
       elevation: 0,
@@ -31,6 +32,11 @@ class MenuNavegador extends StatelessWidget {
         //aqui ma ir evento de elegir icono  para mostrar su página correspondiente
         onTap: (index) {
         // TODO: Manejar el evento de cambio de página
+        // Acción al tocar cada sección -> Mostrar pantalla en modo de desarrollo
+          Navigator.push(
+            context,
+            MaterialPageRoute(builder: (context) => UnderDevelopmentScreen()),
+          );
       },
     );
     
