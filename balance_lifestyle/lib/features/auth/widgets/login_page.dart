@@ -20,63 +20,80 @@ class LoginPage extends StatelessWidget {
         child: Column(
           mainAxisSize: MainAxisSize.min,
           children: [
+            Text(
+              'WELCOME BACK',
+              style: TextStyle(
+                letterSpacing: 0.5,
+                fontFamily: 'Georgia',
+                fontWeight: FontWeight.bold,
+                fontSize: 24,
+                color: AppColors.textPrimary,
+              ),
+              textAlign: TextAlign.center,
+            ),
+            SizedBox(height: 6),
+
+            Text(
+              'Enter your details to continue your journey',
+              style: TextStyle(
+                letterSpacing: 0.3,
+                fontFamily: 'Georgia',
+                fontWeight: FontWeight.bold,
+                fontSize: 14,
+                color: AppColors.textOnPrimary,
+              ),
+              textAlign: TextAlign.center,
+            ),
+            SizedBox(height: 35),
+
             //Textfield para introducir email
-                  SizedBox(
-                  width: 300,
-                  child: TextField(
-                    decoration: InputDecoration(
-                      hintText: 'Email',
-                      hintStyle: TextStyle(
-                        color: AppColors.textOnPrimary,
-                        fontFamily: 'Georgia',
-                      ),
-                      filled: true,
-                      fillColor: Colors.white,
-                      border: OutlineInputBorder(
-                        borderRadius: BorderRadius.circular(15),
-                        borderSide: BorderSide(
-                          color: AppColors.background, 
-                          ),
-                      ),
-                      enabledBorder: OutlineInputBorder(
-                        borderRadius: BorderRadius.circular(15),
-                        borderSide: BorderSide(
-                          color: AppColors.background,
-                        ),
-                      ),
-                    ),
+            SizedBox(
+              width: 300,
+              child: TextField(
+                decoration: InputDecoration(
+                  hintText: 'Email',
+                  hintStyle: TextStyle(
+                    color: AppColors.textOnPrimary,
+                    fontFamily: 'Georgia',
                   ),
+                  filled: true,
+                  fillColor: Colors.white,
+                  border: OutlineInputBorder(
+                    borderRadius: BorderRadius.circular(15),
+                    borderSide: BorderSide(color: AppColors.background),
                   ),
+                  enabledBorder: OutlineInputBorder(
+                    borderRadius: BorderRadius.circular(15),
+                    borderSide: BorderSide(color: AppColors.background),
+                  ),
+                ),
+              ),
+            ),
             const SizedBox(height: 12),
 
             //Textfield para introducir contraseña
             SizedBox(
-                width: 300,
-                child: TextField(
-                    obscureText: true,
-                    decoration: InputDecoration(
-                      hintText: 'Password',
-                       hintStyle: TextStyle(
-                        color: AppColors.textOnPrimary,
-                        fontFamily: 'Georgia',
-                      ),
-                      filled: true,
-                      fillColor: Colors.white,
-                      border: OutlineInputBorder(
-                        borderRadius: BorderRadius.circular(15),
-                        borderSide: BorderSide(
-                          color: AppColors.background,
-                        ),
-                      ),
-                      enabledBorder: OutlineInputBorder(
-                        borderRadius: BorderRadius.circular(15),
-                        borderSide: BorderSide(
-                          color: AppColors.background
-                        ),
-                      ),
-                    ),
-                    
+              width: 300,
+              child: TextField(
+                obscureText: true,
+                decoration: InputDecoration(
+                  hintText: 'Password',
+                  hintStyle: TextStyle(
+                    color: AppColors.textOnPrimary,
+                    fontFamily: 'Georgia',
+                  ),
+                  filled: true,
+                  fillColor: Colors.white,
+                  border: OutlineInputBorder(
+                    borderRadius: BorderRadius.circular(15),
+                    borderSide: BorderSide(color: AppColors.background),
+                  ),
+                  enabledBorder: OutlineInputBorder(
+                    borderRadius: BorderRadius.circular(15),
+                    borderSide: BorderSide(color: AppColors.background),
+                  ),
                 ),
+              ),
             ),
             const SizedBox(height: 15),
 

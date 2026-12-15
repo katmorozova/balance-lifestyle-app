@@ -1,6 +1,7 @@
 import 'package:balance_lifestyle/features/auth/screens/reset_password_screen.dart';
 import 'package:balance_lifestyle/features/auth/widgets/auth_logo_header.dart';
 import 'package:balance_lifestyle/features/auth/widgets/login_page.dart';
+import 'package:balance_lifestyle/features/home/screens/home_page.dart';
 import 'package:balance_lifestyle/theme/app_colors.dart';
 import 'package:flutter/material.dart';
 
@@ -9,6 +10,17 @@ class LoginScreen extends StatelessWidget {
   Widget build(BuildContext context) {
     return Scaffold(
       backgroundColor: AppColors.background,
+      extendBodyBehindAppBar: true,
+      appBar: AppBar(
+        backgroundColor: Colors.transparent,
+        elevation: 0,
+        leading: IconButton(
+          icon: const Icon(Icons.arrow_back, color: AppColors.primary),
+          onPressed: () {
+            Navigator.pop(context);
+          },
+        ),
+      ),
       body: SafeArea(
         child: Center(
           child: Padding(
@@ -30,16 +42,18 @@ class LoginScreen extends StatelessWidget {
                   onResetPressed: () {
                     //Lógica de acción para resetaer contraseña -> MOSTRAR pantalla Reset password
                     Navigator.push(
-                    context,
-                    MaterialPageRoute(
-                      builder: (context) => ResetPasswordScreen(
-                        
+                      context,
+                      MaterialPageRoute(
+                        builder: (context) => ResetPasswordScreen(),
                       ),
-                    ),
-                  );
+                    );
                   },
                   onLoginPressed: () {
                     //Lógica de acción para LOGIN(mostrar pantalla de login/entrada)
+                    Navigator.push(
+                      context,
+                      MaterialPageRoute(builder: (context) => HomePage()),
+                    );
                   },
                 ),
                 // const Spacer(flex: 1),

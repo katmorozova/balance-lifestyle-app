@@ -38,7 +38,7 @@ class EntrancePage extends StatelessWidget {
               fontFamily: 'Georgia',
               fontWeight: FontWeight.bold,
               fontSize: 14,
-              color: AppColors.textAccent,
+              color: AppColors.textOnPrimary,
             ),
             textAlign: TextAlign.center,
           ),
