@@ -2,10 +2,7 @@ import 'package:balance_lifestyle/theme/app_colors.dart';
 import 'package:flutter/material.dart';
 
 class UnderDevelopmentScreen extends StatelessWidget {
-  final String title;
-
-  const UnderDevelopmentScreen({super.key, required this.title});
-
+  
   @override
   Widget build(BuildContext context) {
     return Scaffold(
@@ -26,15 +23,6 @@ class UnderDevelopmentScreen extends StatelessWidget {
           child: Column(
             mainAxisAlignment: MainAxisAlignment.center,
             children: [
-              Text(
-                title,
-                style: const TextStyle(
-                  fontSize: 22,
-                  fontWeight: FontWeight.bold,
-                ),
-                textAlign: TextAlign.center,
-              ),
-              const SizedBox(height: 8),
               const Text(
                 'This screen is under development.\nComing soon...',
                 style: TextStyle(fontSize: 15, color: Colors.grey),
