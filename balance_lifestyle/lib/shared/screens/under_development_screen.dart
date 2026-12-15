@@ -1,3 +1,4 @@
+import 'package:balance_lifestyle/shared/widgets/bottom_nav_bar.dart';
 import 'package:balance_lifestyle/theme/app_colors.dart';
 import 'package:flutter/material.dart';
 
@@ -32,6 +33,7 @@ class UnderDevelopmentScreen extends StatelessWidget {
           ),
         ),
       ),
+       bottomNavigationBar: MenuNavegador(),
     );
   }
 }
