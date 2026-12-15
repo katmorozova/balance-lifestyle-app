@@ -1,5 +1,4 @@
 import 'package:balance_lifestyle/features/auth/screens/entrance_screen.dart';
-import 'package:balance_lifestyle/features/home/screens/home_page.dart';
 import 'package:balance_lifestyle/theme/app_colors.dart';
 import 'package:flutter/material.dart';
 
@@ -21,7 +20,6 @@ class MyApp extends StatelessWidget {
         ),
       ),
       home: const EntranceScreen(),
-      //home: const HomePage(),
     );
   }
 }
