@@ -13,13 +13,13 @@ class MenuNavegador extends StatelessWidget {
             icon: Icon(Icons.home),label: "Home"
           ),
           BottomNavigationBarItem(
-            icon: Icon(Icons.analytics),label:"Stats"
+            icon: Icon(Icons.check_circle_rounded),label:"Tracker"
           ),
           BottomNavigationBarItem(
             icon: Icon(Icons.add_box),label: "Add"
           ),
           BottomNavigationBarItem(
-            icon: Icon(Icons.check_circle_rounded),label: "Tracker"
+            icon: Icon(Icons.shopping_basket_rounded),label: "Shopping"
           ),
           BottomNavigationBarItem(
             icon: Icon(Icons.person),label: "Profile"
